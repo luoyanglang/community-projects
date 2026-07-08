@@ -2,8 +2,8 @@
 
 Language: **English** | [简体中文](./README.zh-CN.md)
 
-> Maintainer: LangGe  
-> Telegram: [@luoyanglang](https://t.me/luoyanglang)
+> Maintainer: 狼哥
+> Telegram: [@langgejishu](https://t.me/langgejishu)
 
 ## Overview
 

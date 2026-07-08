@@ -2,8 +2,8 @@
 
 Language: [English](./README.md) | **简体中文**
 
-> 维护者：LangGe  
-> Telegram：[@luoyanglang](https://t.me/luoyanglang)
+> 维护者：狼哥
+> Telegram：[@langgejishu](https://t.me/langgejishu)
 
 ## 视频教程
 

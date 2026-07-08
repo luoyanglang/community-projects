@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ==================================================
 # Dujiao-Next - One-Click Deploy & Ops Script
-# Author  : LangGe  Telegram: @luoyanglang
+# Author  : 狼哥  Telegram: @langgejishu
 # Based on: dujiao-next/community-projects (MIT)
 # License : MIT
 # ==================================================
@@ -19,7 +19,7 @@ MANAGED_REDIS_MARKER=".dujiao-managed-redis"
 MANAGED_POSTGRES_MARKER=".dujiao-managed-postgres"
 
 # ── Author ─────────────────────────────────────────
-AUTHOR_TG="https://t.me/luoyanglang"
+AUTHOR_TG="https://t.me/langgejishu"
 AUTHOR_DONATE="TMW6EFjwrqrEU827oLZgiig9fkuVi3nfCA"
 
 # ── Colors ─────────────────────────────────────────
@@ -66,7 +66,7 @@ print_banner() {
   clear
   printf '%b\n' "${BM}╔══════════════════════════════════════════════════════════╗${NC}"
   printf '%b\n' "${BM}║           🦄 Dujiao-Next 一键部署 & 运维脚本             ║${NC}"
-  printf '%b\n' "${BM}║         Author: LangGe  Telegram: @luoyanglang           ║${NC}"
+  printf '%b\n' "${BM}║         Author: 狼哥  Telegram: @langgejishu             ║${NC}"
   printf '%b\n' "${BM}╚══════════════════════════════════════════════════════════╝${NC}"
   printf '%b\n' "${C}██████╗ ██╗   ██╗     ██╗██╗ █████╗  ██████╗      ███╗   ██╗███████╗██╗  ██╗████████╗${NC}"
   printf '%b\n' "${C}██╔══██╗██║   ██║     ██║██║██╔══██╗██╔═══██╗     ████╗  ██║██╔════╝╚██╗██╔╝╚══██╔══╝${NC}"
@@ -80,7 +80,7 @@ print_banner() {
   printf '%b\n' "${B}• User:    https://github.com/dujiao-next/user${NC}"
   printf '%b\n' "${B}• Admin:   https://github.com/dujiao-next/admin${NC}"
   printf '%b\n' "${B}• Migrate: https://github.com/luoyanglang/dujiao-migrate${NC}"
-  printf '%b\n' "${DIM}版权所有 (c) ${year} LangGe  |  基于 dujiao-next community-projects (MIT)${NC}"
+  printf '%b\n' "${DIM}版权所有 (c) ${year} 狼哥  |  基于 dujiao-next community-projects (MIT)${NC}"
 }
 
 # ══════════════════════════════════════════════════
@@ -4060,7 +4060,7 @@ handle_deploy_menu() {
 
 show_main_menu() {
   print_line
-  echo "  ${BOLD}独角 Next 运维脚本${NC}  ${DIM}作者: LangGe  Telegram: @luoyanglang${NC}"
+  echo "  ${BOLD}独角 Next 运维脚本${NC}  ${DIM}作者: 狼哥  Telegram: @langgejishu${NC}"
   print_line
   echo "  1) 开始部署"
   echo "  2) 一键更新"
